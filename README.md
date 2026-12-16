@@ -70,10 +70,9 @@ pip install -r requirements.txt
 python app.py
 ```
 
-Open your browser:
+Open your browser
 
-http://127.0.0.1:8080/
-
+NB:Never enable Flask debug mode in a production deployment. Its interactive debugger can expose serious security risks.
 
 
 
